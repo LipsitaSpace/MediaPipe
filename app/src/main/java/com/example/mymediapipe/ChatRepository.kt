@@ -13,6 +13,7 @@ fun sendMessage(
     input: String
 ): String {
 
+    Log.d("Lipsita", "inside send message")
     val userContent = Content.newBuilder()
         .setRole("user")
         .addParts(
@@ -22,6 +23,7 @@ fun sendMessage(
         )
         .build()
 
+    Log.d("Lipsita", "usercontent: ${userContent}")
 
     val response = chat.sendMessage(userContent)
     Log.d("Lipsita", "Response: $response")
@@ -35,6 +37,7 @@ fun sendMessage(
         .content
         .getParts(0)
 
+    Log.d("Lipsita", "part: $part")
     if (part.hasFunctionCall()) {
 
         val call = part.functionCall

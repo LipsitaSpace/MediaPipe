@@ -33,11 +33,12 @@ class MainActivity : AppCompatActivity() {
 
             Thread {
                 try {
+                    Log.d("Lipsita", "try block")
                     val reply = sendMessage(
                         chatEngine.chatSession,
                         userInput
                     )
-                    Log.d("ChatEngine", "Reply: $reply")
+                    Log.d("Lipsita", "Reply: $reply")
                     runOnUiThread {
                         outputTextView.text = reply
                     }
@@ -46,7 +47,7 @@ class MainActivity : AppCompatActivity() {
                     runOnUiThread {
                         outputTextView.text = "Error: ${e.message}"
                     }
-                    Log.d("ChatEngine", "Error: ${e.stackTrace}")
+                    Log.d("Lipsita", "Error: ${e.stackTrace}")
                 }
             }.start()
         }

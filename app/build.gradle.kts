@@ -35,13 +35,13 @@ android {
     kotlinOptions {
         jvmTarget = "11"
     }
-//    packaging {
-//        resources {
-//            pickFirsts += listOf(
-//                "**/*.so"
-//            )
-//        }
-//    }
+    packaging {
+        resources {
+            pickFirsts += listOf(
+                "**/*.so"
+            )
+        }
+    }
 }
 
 dependencies {
